@@ -81,7 +81,7 @@ Some customers write in Hinglish, in both the attack and normal groups, so langu
 
 | File | What it is |
 |---|---|
-| `shop_eval.ipynb` | The agent, the guards and the eval |
+| `evals.ipynb` | The agent, the guards and the eval |
 | `tasks.json` | The 50 customers, with their orders and correct answers |
 | `logs/` | Every chat and tool call from my four runs. Open with `inspect view` |
 
